@@ -14,4 +14,4 @@ brew services start foldaway
 The formula is maintained in the main repository at `packaging/homebrew/foldaway.rb` and copied here on each release;
 see `packaging/homebrew/RELEASING.md` there. Report problems at https://github.com/Danh295/foldaway/issues.
 
-The first release (v0.1.0) is not published yet; until then `Formula/` is empty.
+Current release: v0.1.0.
